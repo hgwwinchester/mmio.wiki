@@ -1,0 +1,2 @@
+# MMIO
+MMIO (working title) is a browser based massively multiplayer roguelike dungeon crawler written in JavaScript. Players navigate procedurally generated dungeon defeating monsters and gaining loot to upgrade their character with. MMIO is permadeath, and each successive dungeon increases in difficulty, with the ultimate aim being to provide tense, collaborative gameplay to a wide audience, utilising the ease of access of browser games.
